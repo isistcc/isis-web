@@ -12,15 +12,11 @@ const firebaseConfig = {
   measurementId: import.meta.env.VITE_FIREBASE_MEASUREMENTID
 }
 
-// Inicializa o Firebase
 const conexao = initializeApp(firebaseConfig)
 
-// Habilita o serviço de Autenticação e Firestore
 export const autenticacao = getAuth(conexao)
 export const bancoDados = getFirestore(conexao)
 
-// Configura a persistência uma única vez na inicialização
-// Vincula a autenticação a guia do navegador (quando fechada finaliza a autenticação automaticamente)
 setPersistence(autenticacao, browserSessionPersistence).catch((error) => {
   console.error('Erro ao configurar persistência:', error)
 })

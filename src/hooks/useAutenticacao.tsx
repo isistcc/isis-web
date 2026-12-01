@@ -17,8 +17,6 @@ import { AutenticacaoContexto } from '../contextos/AutenticacaoContexto'
 
 export function useAutenticacao() {
 
-  // Esse hook depende do contexto de autenticação (AutenticacaoContexto.tsx) para ser executado
-  // Por segurança é recomendável testá-lo antes
 
   const autenticacaoContexto = useContext(AutenticacaoContexto)
 
@@ -26,7 +24,6 @@ export function useAutenticacao() {
     throw new Error('Falta o <AutenticacaoProvider> na aplicação!')
   }
 
-  // Garantida sua existência, recupera os dados armazenados  
   const { usuario, carregando } = autenticacaoContexto
 
 
@@ -56,10 +53,6 @@ export function useAutenticacao() {
     }
   }
 
-  /*
-    Alteração direta do e-mail por praticidade (e-mails fictícios). 
-    Por segurança é recomentado gerar um e-mail de confirmação.
-  */
 
   const alterarAutenticacaoUsuario = async (
     usuarioAtual: User, 
@@ -72,14 +65,13 @@ export function useAutenticacao() {
     let retorno = 'sucesso'
 
     try {    
-      // Reautentica para evitar o erro 'auth/requires-recent-login'
       const credencial = EmailAuthProvider.credential(emailAtual, senhaAtual)
       await reauthenticateWithCredential(usuarioAtual, credencial)
-      // Altera o e-mail
+      
       if (novoEmail && novoEmail !== usuarioAtual.email) {
         await updateEmail(usuarioAtual, novoEmail)
       }
-      // Altera a senha
+
       if (novaSenha) {
         await updatePassword(usuarioAtual, novaSenha)
       } 
@@ -114,11 +106,9 @@ export function useAutenticacao() {
     let retorno = 'sucesso'
 
     try {    
-      // Reautentica o usuário para evitar o erro 'auth/requires-recent-login'
       const credencial = EmailAuthProvider.credential(email, senha)
       await reauthenticateWithCredential(usuario, credencial)
 
-      // Remove o usuário do Authentication
       await deleteUser(usuario)
 
     } catch (error) {
@@ -144,13 +134,11 @@ export function useAutenticacao() {
   }
 
 
-  // Retorna o usuário autenticado
   const usuarioAutenticado = (): User | null => {
     return autenticacao.currentUser
   }
 
 
-  // Realiza o login do usuário
   const validarUsuario = async (email: string, senha: string): Promise<string> => {
 
     let retorno = 'sucesso'
@@ -179,7 +167,6 @@ export function useAutenticacao() {
     return retorno
   }
 
-  // Encerra a sessão do usuário
   const deslogar = async (): Promise<string> => {
 
     let retorno = 'sucesso'
