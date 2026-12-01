@@ -1,0 +1,39 @@
+:root {
+
+    --cor-primaria-clara: #FDEEF5;
+    --cor-primaria-base: #F59DC2;
+    --cor-primaria-escura: #E04B95;
+    --cor-secundaria-clara: #EEDDF0;
+    --cor-secundaria-base: #B77FCD;
+    --cor-secundaria-escura: #422064;
+    --cor-terciaria-erro: #d90429;
+    --cor-terciaria-fundo: #ffffff;
+    --cor-terciaria-texto: #737373;
+    --fonte-base: "Poppins", sans-serif;
+    --fonte-logo: "Cormorant Garamond", "sans-serif";
+    --tamanho-pequeno: .75rem;
+    --tamanho-base1: 1rem;
+    --tamanho-base2: 1.4rem;
+    --tamanho-titulo: 2rem;
+    --tamanho-logo1: 3rem;
+    --tamanho-logo2: 6rem;
+}
+
+* {
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+
+body,
+input,
+textarea,
+button {
+    font-family: var(--fonte-base);
+    font-size: var(--tamanho-base1);
+}
+
+h1 {
+    font-family: var(--fonte-base);
+    font-size: var(--tamanho-titulo);
+}

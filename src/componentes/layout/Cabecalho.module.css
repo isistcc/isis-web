@@ -1,0 +1,34 @@
+.conteiner {
+  background-color: var(--cor-terciaria-fundo);
+  display: flex;
+}
+
+.nome {
+  color: var(--cor-primaria-escura);
+  font-family: bold var(--fonte-logo);
+  padding: 10px;
+  text-decoration: none;
+}
+
+.imagem {
+  height: 70px;
+  width: auto;
+  margin-top: 10px;
+  margin-left: 15px;
+}
+
+.subTitulo {
+  color: var(--cor-terciaria-texto);
+  padding: 10px;
+  text-decoration: none;
+}
+
+.aDireita {
+  display: flex;
+  margin-right: 10px;
+  margin-left: auto;
+  font-family: var(--fonte-base);
+  font-size: var(--tamanho-base2);
+  align-items: center;
+  justify-content: center;
+}

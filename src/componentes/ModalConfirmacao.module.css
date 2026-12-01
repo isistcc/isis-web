@@ -1,0 +1,64 @@
+.conteiner {
+    display: flex;
+    flex-direction: column;
+    background-color: var(--cor-secundaria-clara);
+    border: 1px solid var(--cor-primaria-clara);
+    width: 350px;
+    height: 275px;
+    border-radius: 5px;
+    position: fixed;
+    overflow: hidden;
+    z-index: 2;
+}
+
+.conteinerMensagem {
+    display: flex;
+    justify-content: center;
+    align-items: center;  
+    height: 100%;
+    width: 100%;
+    padding: 10px;
+}
+
+.titulo {
+    background-color: var(--cor-secundaria-escura);
+    color: var(--cor-secundaria-clara);
+    font-size: var(--tamanho-base2);
+    padding: 12px;
+    width: 100%;
+    text-align: center;
+}
+
+.mensagem {
+    color: var(--cor-primaria-escura);
+    margin-bottom: 25px;
+    text-align: center;
+}
+
+.conteinerBotoes {
+    display: flex;
+    justify-content: flex-end;
+    gap: 10px;
+    padding: 0 15px 15px 15px;
+    width: 100%;
+}
+
+.botaoCancelar {
+    background-color: transparent;
+    border: 1px solid var(--cor-secundaria-escura);
+    color: var(--cor-secundaria-escura);
+    width: 110px;
+    padding: 10px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.botaoConfirmar {
+    background-color: var(--cor-secundaria-escura);
+    border: 1px solid var(--cor-primaria-clara);
+    color: var(--cor-secundaria-clara);
+    width: 110px;
+    padding: 10px;
+    border-radius: 5px;
+    cursor: pointer;
+}

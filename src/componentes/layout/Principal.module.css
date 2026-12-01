@@ -1,0 +1,27 @@
+.gridConteiner {
+    background-color: var(--cor-terciaria-fundo);
+    display: grid;
+    height: 100vh;
+    grid-template-columns: 1fr;
+    grid-template-rows: 100px 1fr 90px;
+    grid-template-areas: 
+        'cabecalho'
+        'conteudo'
+        'rodape';
+}
+
+header {
+    grid-area: cabecalho;
+}
+
+aside {
+    grid-area: lateral;
+}
+
+main {
+    grid-area: conteudo;
+}
+
+footer {
+    grid-area: rodape;
+}

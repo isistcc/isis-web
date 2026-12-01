@@ -1,0 +1,37 @@
+.conteiner {
+    background: var(--cor-primaria-escura);
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: flex-start;    
+    padding-left: 20px;
+    z-index: 1;
+}
+
+.botaoMenu {
+    background: none;
+    border: none;
+    color: var(--cor-secundaria-clara);
+    margin: 20px 0px;
+}
+
+.itemConteiner {
+    width: 100%;
+}
+
+.item {
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    padding: 5px 0px;
+    margin-bottom: 10px;
+    text-decoration: none;
+    background-color: none;
+    border: none;
+}
+
+.rotulo {
+    color: var(--cor-secundaria-clara);
+    margin-left: 20px;
+    font-size: 1rem;
+}
